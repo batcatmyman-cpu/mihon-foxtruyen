@@ -1,0 +1,15 @@
+apply plugin: 'kotlin-android'
+
+ext {
+    extName = 'FoxTruyen'
+    extClass = '.FoxTruyen'
+    extVersionCode = 1
+    extVersionSuffix = null
+    extDescription = 'Nguồn truyện từ FoxTruyen'
+    extAuthor = 'Bạn'
+    extPkg = 'vi.foxtruyen'
+}
+
+dependencies {
+    implementation project(':core')
+}
